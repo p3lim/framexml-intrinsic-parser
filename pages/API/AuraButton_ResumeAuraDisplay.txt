@@ -1,0 +1,2 @@
+{{intrinsicmethod|mixin=AuraButtonSharedMixin}}
+{{apisig|AuraButton:ResumeAuraDisplay()}}

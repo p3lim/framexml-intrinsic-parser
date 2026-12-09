@@ -31,10 +31,13 @@ This data object has these [[forbidden aspect]]s attached to it, which will rest
 {| class="darktable zebra"
 | <section begin=IntrinsicMethods/>
 : {{apilink|t=Function|AuraButton:GetTooltipAnchorPoint|ret=tooltipAnchorPoint, tooltipOffsetX, tooltipOffsetY}}
+: {{apilink|t=Function|AuraButton:IsAuraDisplaySuspended|ret=auraDisplaySuspended}}
+: {{apilink|t=Function|AuraButton:ResumeAuraDisplay}}
 : {{apilink|t=Function|AuraButton:SetCancelAuraButtons|arg=cancelAuraButtons}}
 : {{apilink|t=Function|AuraButton:SetHideTooltipInCombat|arg=hideInCombat}}
 : {{apilink|t=Function|AuraButton:SetTooltipAnchorPoint|arg=point, offsetX, offsetY}}
-: {{apilink|t=Function|AuraButton:ShouldHideTooltipInCombat|ret=tooltipHideInCombat}}<section end=IntrinsicMethods/>
+: {{apilink|t=Function|AuraButton:ShouldHideTooltipInCombat|ret=tooltipHideInCombat}}
+: {{apilink|t=Function|AuraButton:SuspendAuraDisplay}}<section end=IntrinsicMethods/>
 ------ <span style="font-size: 110%;">Methods inherited from {{tlygo|CustomAuraButtonTemplate}}:</span>
 : {{apilink|t=Function|AuraButton:AddAuraAssignedAnimation|arg=animationGroup}}
 : {{apilink|t=Function|AuraButton:AddAuraShownAnimation|arg=animationGroup}}
@@ -93,7 +96,6 @@ This data object has these [[forbidden aspect]]s attached to it, which will rest
 |- class="mw-collapsible" id="mw-customcollapsible-methods"
 |
 {{:UIOBJECT_Frame|method}}
-{{:UIOBJECT_Region|method}}
 {{:UIOBJECT_ScriptRegion|method}}
 {{:UIOBJECT_ScriptRegionResizing|method}}
 {{:UIOBJECT_AnimatableObject|method}}
