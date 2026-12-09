@@ -1,0 +1,5 @@
+{{intrinsicmethod|mixin=AuraButtonSharedMixin}}
+{{apisig|auraDisplaySuspended {{=}} AuraButton:IsAuraDisplaySuspended()}}
+
+==Returns==
+:;auraDisplaySuspended:{{apitype|unknown}}
